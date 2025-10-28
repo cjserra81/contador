@@ -1,0 +1,14 @@
+body{
+    display: flex;
+
+}
+div{
+    
+}
+
+button{
+    background-color: blue;
+    padding: 50px;
+    margin: auto;
+    display: block;
+}
